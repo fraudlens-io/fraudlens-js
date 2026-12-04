@@ -1,0 +1,26 @@
+{
+  "name": "fraudlens-js",
+  "version": "1.0.0",
+  "description": "Thin Node server client for FraudLens API — secret key only",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "license": "MIT",
+  "keywords": ["fraudlens", "antifraud", "email-reputation", "signup-fraud"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fraudlens-io/fraudlens-js.git"
+  },
+  "homepage": "https://fraudlens.io/docs/api/",
+  "bugs": {
+    "url": "https://fraudlens.io/status/"
+  }
+}
